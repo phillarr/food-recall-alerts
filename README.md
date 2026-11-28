@@ -2,15 +2,15 @@
 
 Get official French food recall notices as clear English alerts in Slack: what was recalled, the risk, who is most at risk, what to do, and the link to the official notice.
 
-<!-- Once the video is published, add the badge and thumbnail (and whitelist thumbnail.jpg):
-[![Watch the video](https://img.shields.io/badge/YouTube-Watch%20the%20walkthrough-red?logo=youtube)](<VIDEO_URL>)
+[![Watch the video](https://img.shields.io/badge/YouTube-Watch%20the%20walkthrough-red?logo=youtube)](https://www.youtube.com/watch?v=fI4BeqefmOs)
 
-[![Watch the video on YouTube](thumbnail.jpg)](<VIDEO_URL>)
--->
+[![Watch the video on YouTube](thumbnail.jpg)](https://www.youtube.com/watch?v=fI4BeqefmOs)
+
+Example alert (brand hidden):
 
 ```
 🇫🇷 Food recall in France: vacuum-packed herring fillet (Filet de hareng (conditionné sous-vide))
-Brand: E. Leclerc| Sold in: TARN (81)
+Brand: [brand] | Sold in: TARN (81)
 Risk: Histamine level above the target value was detected during a self-check, posing a risk of endogenous toxins (histamine).
 Most at risk: not stated
 What to do: Stop consuming the product, stop using it, return it to the point of sale, contact the point of sale, contact the consumer service, and destroy the product.
